@@ -1,0 +1,266 @@
+    * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    }
+
+    body {
+    background-color:rgb(248, 238, 205);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    main {
+    background-color: rgb(250, 211, 84);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    /* margin: auto 0; */
+    }
+
+    .container{
+        padding: 0 15px;
+        max-width: 1000px;
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+
+    header {
+    background-color:rgb(248, 238, 205);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+    /* margin-top: 20px; */
+    }
+
+    nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    }
+
+    .button-lookalike {
+        border: solid 2px rgb(49, 47, 47);
+        /* padding: 5.5px; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 9px;
+        margin-top: -7px;
+        width: 85px;
+        height: 25px;
+    }
+
+    a {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    font-weight: bold;
+    font-size: small;
+    color: black;
+    align-items: center;
+    }
+
+    .section-1 {
+        border: transparent;
+        background-image: url(./wheat-removebg-preview.png);
+        background-position: 195px 30px;
+        background-repeat: 
+        no-repeat;
+        background-size: 500px;
+        background-color:rgb(248, 238, 205);
+        width: 100%;
+        text-align: center;
+    }
+
+    .org {
+        font-weight: 620;
+    font-size: 100px;
+    color: rgb(49, 47, 47);
+    padding: 3rem;
+    }
+
+    .search {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    width: 350px;
+    margin-top: 80px;
+    border: none;
+    border-bottom: solid 1px black;
+    padding-left: 25px;
+    padding-top: 10px;
+    outline: none;
+    }
+
+    .paragraph-1 {
+        margin-top: 25px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .section-2 {
+        background-color: rgb(51, 49, 49);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 13rem;
+    }
+
+    .section-2body {
+        width: 40%;
+        /* margin: 0 auto; 
+        */
+        margin-top: 135px;
+        margin-left: 80px;
+        /* line-height: 1.6; */
+    }
+
+    .home-made {
+        font-size: 50px;
+        font-weight: 500;
+    }
+
+    .paragraph-2 {
+        border: transparent;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        font-weight: 100;
+        color: rgb(194, 185, 185);
+    }
+
+    button {
+        /* margin-top: 15px; */
+        border: transparent;
+        background-color: rgb(250, 211, 84);
+        font-weight:bolder;
+        color: rgb(44, 43, 43);
+        padding: 10px;
+        font-size: 12px;
+    }
+/* 
+    .egg {
+        box-shadow: 2px 8px 14px gray;
+        background: none;
+    } */
+
+    .egg-and-tomato {
+        display: flex;
+        justify-content: center;
+        margin-left: 500px;
+        position: absolute;
+        top: 43rem;
+        left: 10rem;
+        /* box-shadow: 10px 22px 8px gray; */
+    }
+
+    .section-3 {
+        background-color: white;
+        background-image: url(./spag_img-removebg-preview.png);
+        background-repeat: no-repeat;
+        background-position: -8px 100px;
+        background-size: 350px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .section-3body {
+        width: 40%;
+        /* margin: 0 auto; 
+        */
+        margin-top: 135px;
+        margin-left: 590px;
+        margin-bottom: 50px;
+    }
+
+    .quality {
+        font-size: 50px;
+        font-weight: 500;
+    }
+
+    .paragraph-3 {
+        border: transparent;
+        margin-top: 15px;
+        margin-bottom: 8px;
+        /* font-weight: 300; */
+        color: black;
+    }
+
+    .paragraph-4 {
+        border: transparent;
+        margin-top: 55px;
+        margin-bottom: 8px;
+        /* font-weight: 300; */
+        color: black;
+    }
+
+    .footer {
+        background-color: rgb(250, 211, 84);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        padding: 25px;
+    }
+
+    .informed {
+        font-size: 40px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .footer-search {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 35px;
+    }
+
+    .search-2{
+        width: 250px;
+        border: 1.3px solid rgb(44, 43, 43);
+        background-color: rgb(250, 211, 84);
+        color: rgb(24, 23, 23);
+        padding: 8px;
+    }
+
+    .subscribe {
+        border: 1.5px solid rgb(44, 43, 43);
+        background-color: rgb(44, 43, 43);
+        color: rgb(100, 96, 96);
+        font-weight: 20px;
+        /* margin-left: 5px; */
+        padding: 8px;
+        /* width: 100px;
+        height: 35px; */
+    }
+
+    .footer-link {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-between;
+        margin: 42px 23px 55px;
+        margin-top: 55px;
+        padding: 25px;
+        list-style: none;
+        font-weight: 100;
+        color: rgb(44, 43, 43);
+        cursor: pointer;
+    }
+
+    .o-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
