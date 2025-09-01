@@ -27,6 +27,8 @@
         max-width: 1000px;
         margin: 0 auto;
         margin-top: 20px;
+        /* position: sticky;
+        top: 0; */
     }
 
     header {
@@ -88,6 +90,12 @@
     font-size: 100px;
     color: rgb(49, 47, 47);
     padding: 3rem;
+    }
+
+    .section-1 i {
+        position: absolute;
+        top: 9rem;
+        left: 31.3rem;
     }
 
     .search {
